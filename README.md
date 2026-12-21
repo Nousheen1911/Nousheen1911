@@ -27,7 +27,7 @@ I build websites with WordPress, PHP, MySQL, and JavaScript. I'm currently looki
 
 ## 📊 GitHub Stats
 
-![Nousheen's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=default)
+![Nousheen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nousheen1911&show_icons=true&theme=default)
 
 ## 📫 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/nousheen-saleem/
